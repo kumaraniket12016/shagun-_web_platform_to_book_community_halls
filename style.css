@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+/* *{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+} */
+
+body{
+    font-family: 'Poppins',sans-serif;
+}
+header{
+    width:80%;
+    height:95vh;
+    border:1px solid black;
+    margin:auto;
+}
+header nav{
+    width:95%;
+    height:7%;
+    margin: auto;
+    border:1px solid black;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+
+}
+header nav ul{
+  display: flex;
+  list-style:none;
+}
+header nav ul li{
+  padding: 3px 15px; 
+}
+header nav ul li:nth-last-child(1){
+  background-color: black;
+  border-radius: 20px;
+  padding: 4px 20px;
+}
+header nav ul li:nth-last-child(1) a{
+  color: white;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #121123;
+    font-size: 13px;
+    transition: .3s linear;
+    font-weight: 500;
+}
+header nav ul li a:hover {
+    color:grey;
+}
+.menu{
+  display: none;
+}
+header .content{
+  position:relative;
+  width: 100%;
+  height: 93%;
+  border:1px solid black;
+}
+header .content::before{
+  position:absolute;
+  content: '';
+  height: 80%;
+  width: 100%;
+  border: 1px solid black;
+  background-image: url('resources/shaadi.png');
+  background-size: cover;
+  border-radius: 10px;
+  z-index: -1;
+  
+}
+header .content .cont-box{
+  color: white;
+  width:500px;
+  height:auto;
+  padding: 30px;
+}
+header .content .cont-box h1{
+  line-height: 35px;
+  font-width: 800;
+}
+header .content .cont-box p{
+  font-size: 14px;
+  font-weight: 500;
+  color:rgb(241,241,241);
+  text-shadow: 5px 5px 9px black;
+  
+}
+header .content .cont-box button{
+  margin-top:25px ;
+  padding:10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  border:2px solid black;
+  outline:none;
+  background-color: white;
+  color: black;
+  font-weight: 700;
+  box-shadow: 2px 3px 9px 4px;
+  transition: .3s linear;
+}
+header .content .cont-box button:hover{
+  color:white;
+  background-color: black;
+  border:2px solid white;
+}
+header .big-box{
+  position: relative;
+  height: 200px;
+  top: 50px;
+  width: 100%;
+  /* border: 1px solid black; */
+
+}
+header .small-box{
+  position: absolute;
+  top: 0px;
+  left: 29px;
+  height: 60px;
+  z-index: 1;
+  width: 60%;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  border-radius: 5px;
+  background-color: white;
+  box-shadow: 0px 10px 25px rgb(114,114,114);
+  padding: 10px 10px;
+}
+header .big-box .small-box .card{
+  width:200px;
+  height: 100%;
+  
+  /* border: 1px solid black; */
+
+}
+header .big-box .small-box .card h4{
+  font-size: 15px;
+  margin: 0;
+  font-weight: 700;
+  margin-left: 5px;
+  
+}
+header .big-box .small-box .card .icon{
+  position: absolute;
+  font-size: 13px;
+  margin: 5px 0px 0px 5px;
+  transition: .3s linear;
+  display: inline-block;
+}
+header .big-box .small-box .card input{
+  margin: 5px 0 0 5px;
+  padding: 5px 0;
+  border:none;
+  outline: none;
+  font-size: 13px;
+}
+header .big-box .small-box .Explore-button{
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  outline: none;
+  border: none;
+  padding: 11px 15px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: .3s linear;
+}
+header .big-box .small-box .Explore-button:hover{
+  background-color: gray;
+}
+header .big-box .halls-list{
+  height:200px ;
+  width:100% ;
+  position: relative;
+  top:40px ;
+  border:1px solid black;
+  margin: auto;
+  border-radius: 5px;
+}
