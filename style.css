@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
 /* *{
     padding: 0px;
     margin: 0px;
@@ -26,6 +26,23 @@ header nav{
     align-items: center;
 
 }
+header nav h4{
+  font-family: "Parisienne", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 32px;
+  margin-top: 33px;
+  color: #C23E73;
+  transition: .2s linear;
+}
+header nav h4:hover{
+  color: #9E8B63 ;
+}
+header nav a{
+  text-decoration: none;
+  /* color: black; */
+  transition: .3s ease;
+}
 header nav ul{
   display: flex;
   list-style:none;
@@ -34,7 +51,7 @@ header nav ul li{
   padding: 3px 15px; 
 }
 header nav ul li:nth-last-child(1){
-  background-color: black;
+  background-color: #C23E73;
   border-radius: 20px;
   padding: 4px 20px;
 }
@@ -46,11 +63,11 @@ header nav ul li a {
     text-decoration: none;
     color: #121123;
     font-size: 13px;
-    transition: .3s linear;
+    transition: .1s linear;
     font-weight: 500;
 }
 header nav ul li a:hover {
-    color:grey;
+    color: #9E8B63 ;
 }
 .menu{
   display: none;
@@ -67,7 +84,7 @@ header .content::before{
   height: 80%;
   width: 100%;
   /* border: 1px solid black; */
-  background-image: url('resources/shaadi.png');
+  background-image: url('resources/shaadi4.png');
   background-size: cover;
   border-radius: 10px;
   z-index: -1;
@@ -88,6 +105,7 @@ header .content .cont-box p{
   font-weight: 500;
   color:rgb(241,241,241);
   text-shadow: 5px 5px 9px black;
+  max-width: 420px;
   
 }
 header .content .cont-box button{
@@ -95,12 +113,12 @@ header .content .cont-box button{
   padding:10px 20px;
   border-radius: 20px;
   cursor: pointer;
-  border:2px solid black;
+  border:2px solid white;
   outline:none;
-  background-color: white;
-  color: black;
-  font-weight: 700;
-  box-shadow: 2px 3px 9px 4px;
+  background-color: #C23E73 ;
+  color: white;
+  font-weight: 750;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
   transition: .3s linear;
 }
 header .content .cont-box button:hover{
@@ -160,7 +178,7 @@ header .big-box .small-box .card input{
   font-size: 13px;
 }
 header .big-box .small-box .Explore-button{
-  background-color: black;
+  background-color: #C23E73;
   color: white;
   border-radius: 20px;
   outline: none;
@@ -171,7 +189,7 @@ header .big-box .small-box .Explore-button{
   transition: .3s linear;
 }
 header .big-box .small-box .Explore-button:hover{
-  background-color: gray;
+  background-color: black;
 }
 header .big-box .halls-list{
   height:auto;
@@ -227,6 +245,7 @@ header .big-box .halls-list .card .sub-card img{
  height: 62%;
  width: 100%;
  background-size: cover;
+ transition: .3s ease-in-out;
  margin-top: 10px;
 }
 header .big-box .halls-list .card .sub-card img:hover{
@@ -249,12 +268,13 @@ header .big-box .halls-list .card .sub-card .pricebox .fa-indian-rupee-sign {
 header .big-box .halls-list .card .sub-card .pricebox a{
   text-decoration: none;
   color:white;
-  background-color: black;
-  border: 1px solid black;
+  background-color: #C23E73;
+  /* border: 1px solid black; */
   border-radius: 20px;
   padding: 4px 10px;
   font-size: 11px;
   margin-left: 25px;
+  transition: .3s linear;
 }
 header .big-box .halls-list .card .sub-card .pricebox a:hover{
   border: 2px solid black;
@@ -326,7 +346,8 @@ header .big-box .halls-list .card .sub-card .pricebox a:hover{
   object-position: center;
   border-radius:25px;
   filter: saturate(50%);
-  border: 1px solid black;
+  /* border: 1px solid black; */
+  transition: .55s linear;
 
   
 }
@@ -335,6 +356,8 @@ header .big-box .halls-list .card .sub-card .pricebox a:hover{
   cursor: pointer;
   box-shadow: 0px 2px 6px 1px black;
   border: none;
+  transform: scale(1.2);
+   
 
 }
 .memories .memories-pics .card .mem-image h4{
@@ -434,5 +457,111 @@ header .big-box .halls-list .card .sub-card .pricebox a:hover{
 .why .whytext .whycards .card .extra{
   margin-top: 25px;
 }
+footer{
+  width:100%;
+  height: auto;
+  margin-top: 70px;
+  background-color: rgb(249,249,255);
+}
+footer .container{
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 45px;
+}
+footer .container .follow{
+  width: 25%;
+  height: auto;
+}
+footer .container .reachus{
+  width: 25%;
+  height: auto;
+}
+footer .container .our-office{
+  width: 25%;
+  height: auto;
+}
+footer .container h4{
+  color: #121123;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+footer .container .follow .social{
+  position: relative;
+  display: flex;
+  margin-left: -9px;
+  /* border:1px solid black; */
+  /* justify-content: space-between; */
+}
+footer .container .follow .social a{
+  color: #121123;
+  
 
+}
+footer .container .follow .social a i{
+  height: 40px;
+  width: 40px;
+  margin-right: 5px;
+  font-size: 25px;
+  transition: .2s linear;
+}
 
+footer .container .follow .social a:nth-child(1):hover{
+  cursor: pointer;
+  color: rgb(24, 119, 242);
+}
+footer .container .follow .social a:nth-child(2):hover{
+  cursor: pointer;
+  color: rgb(225, 48, 108);
+}
+footer .container .follow .social a:nth-child(3):hover{
+  cursor: pointer;
+  
+  color: #1DA1F2;
+}
+footer .container .follow .social a:nth-child(4):hover{
+  cursor: pointer;
+  color:#FF0000;
+  
+}
+footer .container .our-office p {
+  max-width: 200px;
+  
+  
+}
+footer .container .our-office a{
+  display: inline-block;
+  text-decoration: none;
+  color:#C23E73;
+  font-style: italic;
+  transition: .3s ease;
+}
+footer .container .our-office a:hover{
+  /* position: relative; */
+  /* text-decoration: none; */
+  color:rgb(24, 119, 242);
+  transform: translate(5px);
+  font-style: italic;
+  
+}
+footer .container .support a{
+  max-width: 300px;
+  text-decoration: none;
+  display: block;
+  margin-top: 12px;
+  color: black;
+
+}
+footer .container .support a:hover{
+  color: #C23E73;
+
+}
+footer hr{
+  width: 95%;
+  border: none;
+  height: 0.7px;
+  background-color: black;
+  margin-bottom: 30px;
+}
+footer .lastwords p{
+  text-align: center;
+}
