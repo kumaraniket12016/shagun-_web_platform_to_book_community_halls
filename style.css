@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
 
 /* *{
     padding: 0px;
@@ -13,14 +13,14 @@ body{
 header{
     width:80%;
     height:95vh;
-    border:1px solid black;
+    /* border:1px solid black; */
     margin:auto;
 }
 header nav{
     width:95%;
     height:7%;
     margin: auto;
-    border:1px solid black;
+    /* border:1px solid black; */
     display: flex;
     justify-content:space-between;
     align-items: center;
@@ -59,14 +59,14 @@ header .content{
   position:relative;
   width: 100%;
   height: 93%;
-  border:1px solid black;
+  /* border:1px solid black; */
 }
 header .content::before{
   position:absolute;
   content: '';
   height: 80%;
   width: 100%;
-  border: 1px solid black;
+  /* border: 1px solid black; */
   background-image: url('resources/shaadi.png');
   background-size: cover;
   border-radius: 10px;
@@ -174,11 +174,11 @@ header .big-box .small-box .Explore-button:hover{
   background-color: gray;
 }
 header .big-box .halls-list{
-  height:auto ;
+  height:auto;
   width:100% ;
   position: relative;
   top:40px ;
-  border:1px solid black;
+  /* border:1px solid black; */
   margin: auto;
   border-radius: 10px;
   padding-bottom: 20px;
@@ -193,7 +193,7 @@ header .big-box .halls-list:before{
   position:absolute;
   background: rgb(241,241,241,.7);
   border-radius: 10px;
-  backdrop-filter: blur(15px);
+  backdrop-filter: blur(5px);
   z-index: -1;
 }
 header .big-box .halls-list h4{
@@ -204,7 +204,7 @@ header .big-box .halls-list h4{
 header .big-box .halls-list .card{
   width:96%;
   height: auto;
-  border: 1px solid black;
+  /* border: 1px solid black; */
   margin:0 auto;
   display: flex;
   justify-content: space-between;
@@ -214,6 +214,225 @@ header .big-box .halls-list .card{
 header .big-box .halls-list .card .sub-card{
   height: 150px;
   width: 200px;
-  border: 1px solid black;
+  padding-bottom: 20px;
+  /* border: 1px solid black; */
 
 }
+header .big-box .halls-list .card .sub-card h3{
+  margin:2px 0px 0px 0px;
+  font-size:15px ;
+  font-weight: 600;
+}
+header .big-box .halls-list .card .sub-card img{
+ height: 62%;
+ width: 100%;
+ background-size: cover;
+ margin-top: 10px;
+}
+header .big-box .halls-list .card .sub-card img:hover{
+  cursor: pointer;
+  filter: brightness(120%);
+}
+header .big-box .halls-list .card .sub-card .pricebox{
+  display: flex;
+  /* justify-content: space-evenly; */
+  align-items: center;
+}
+header .big-box .halls-list .card .sub-card .pricebox h2 {
+  font-size: 12px;
+  font-weight: 500;
+}
+header .big-box .halls-list .card .sub-card .pricebox .fa-indian-rupee-sign {
+   font-size: 12px;
+   margin-left: 0px;
+}
+header .big-box .halls-list .card .sub-card .pricebox a{
+  text-decoration: none;
+  color:white;
+  background-color: black;
+  border: 1px solid black;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 11px;
+  margin-left: 25px;
+}
+header .big-box .halls-list .card .sub-card .pricebox a:hover{
+  border: 2px solid black;
+  background-color: white;
+  color:black;
+  font-weight: 700;
+}
+.memories{
+  width: 65%;
+  height: auto;
+  margin: auto;
+  margin-top: 150px;
+  /* border:1px solid black; */
+  
+}
+.memories h1{
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 5px;
+  
+ 
+}
+.memories .fa-heart{
+  color: red;
+  font-size: 25px;
+  
+}
+.memories p{
+  font-weight: 400;
+  text-align: center;
+  margin-top: 5px;
+}
+.memories .memories-pics{
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border:1px solid black; */
+}
+.memories .memories-pics .card{
+  position: relative;
+  height:350px ;
+  width:180px ;
+  /* border: 1px solid black; */
+  border-radius: 25px;
+}
+.memories .memories-pics .card h3{
+     width:100px;
+     padding: 5px 8px;
+     background-color: black;
+     color: white;
+     font-weight: 400;
+     border-radius: 20px;
+     display: grid;
+     place-items: center;
+     margin:0px;
+}
+.memories .memories-pics .card .mem-img{
+  position: relative;
+  height: 350px;
+  width: 100%;
+  margin-top: 0px;
+}
+.memories .memories-pics .card .mem-image img{
+  position:relative;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+  border-radius:25px;
+  filter: saturate(50%);
+  border: 1px solid black;
+
+  
+}
+.memories .memories-pics .card .mem-image img:hover{
+  filter: saturate(100%);
+  cursor: pointer;
+  box-shadow: 0px 2px 6px 1px black;
+  border: none;
+
+}
+.memories .memories-pics .card .mem-image h4{
+  margin: 0px;
+  font-weight: 400;
+  text-align: center;
+  font-family: "Cedarville Cursive", cursive;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 20px;
+}
+.why{
+  display: flex;
+  /* justify-content: space-evenly; */
+  border-radius: 20px;
+  background-color: #F2EAE0;
+  margin-top: 150px;
+  height: auto;
+  width: 100%;
+  box-shadow: 0px 2px 9px 1px grey;
+
+  /* border: 1px solid black; */
+}
+.why .whyimage{
+  position: relative;
+  height: 450px;
+  border-radius: 20px;
+  width: 350px;
+  /* border: 1px solid black; */
+  
+}
+.why .whyimage img{
+  border-radius: 20px 0px 0px 20px;
+  position: relative;
+  width: 100%;
+  height:450px;
+  object-fit: cover;
+  object-position: center;
+
+}
+.why .whytext h3{
+  color: #C23E73;
+  margin-left: 50px;
+  font-family: "Playwrite AU SA Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+.why .whytext p{
+  color: #1D356D;
+  max-width: 550px;
+  margin-left: 50px;
+  margin-top: 0px;
+}
+.why .whytext .whycards{
+  position: relative;
+  margin-left: 50px;
+  /* border: 1px solid black; */
+  height: 300px;
+  width: 800px;
+  display: flex;
+  justify-content: space-between;
+  align-self:center;
+}
+.why .whytext .whycards .card{
+  position:relative;
+  height:55%;
+  width:55%;
+  /* border:1px solid black; */
+  border-radius: 15px;
+  box-shadow: 0px 2px 9px 1px grey;
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.8px;
+  padding:15px 10px 20px 12px;
+  margin-top: 70px;
+  margin-right:15px ;
+}
+.why .whytext .whycards .card h4{
+ font-weight: 500;
+ margin-bottom: 2px;
+ font-size: 15px;
+ color: #C23E73;
+
+}
+.why .whytext .whycards .card p{
+  font-size: 13px;
+  margin-left:0px;
+  margin-top: 10px;
+  margin-bottom: 2px;
+  
+}
+.why .whytext .whycards .card i{
+  font-size: 40px;
+  color: #1D356D;
+}
+.why .whytext .whycards .card .extra{
+  margin-top: 25px;
+}
+
+
