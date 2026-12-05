@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <a href="index.html"><h4>Shagun</h4></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="discover.html">Discover</a></li>
+            <li><a href="#">Special Deals</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="#">Register</a></li>
+        </ul>
+        <i class="fa-sharp fa-solid fa-bars menu"></i>
+    </nav>
+    <div class="context">
+      
+      <div class="top-content">
+            <div class="image-context ">
+              <div class="image active">
+                 <img src="resources/pathu1.avif" alt="Pathumudi Hall">
+              </div>
+              <div class="image">
+                 <img src="resources/pathu2.avif" alt="Pathumudi Hall">
+              </div>
+              <div class="image">
+                 <img src="resources/pathumudi.jpg" alt="Pathumudi Hall">
+              </div>
+           </div>
+           <div class="text-context">
+            <h2>Pathumudi Hall</h2>
+            <p>Pathumudi Soudha, opp. Hotel Janatha Deluxe, Ballalbagh, Kodailbail, Mangaluru, Karnataka 575003</p>
+            <a href="https://maps.app.goo.gl/2CrwsFzciF1z6SGn9" target="_blank"><i class="fa-solid fa-location-dot"></i>Lallbagh, Mangalore</a>
+            <h2><i class="fa-solid fa-indian-rupee-sign"></i>10,021 /day</h2>
+            <div class="button-box">
+              <span><i class="fa-solid fa-people-line"></i> 350 Hall Capacity</span>
+              <span><i class="fa-solid fa-car"></i> 50 car parking</span>
+              <span><i class="fa-solid fa-wind"></i> Air conditioning</span>
+              <span><i class="fa-solid fa-couch"></i> 8 rooms</span>
+              <div class="book-here-buttons">
+                <button>Check Availability</button>
+                <button onclick="openFormcontainer()">Book here</button>
+              </div>           
+            </div>
+          </div>
+      </div>
+      
+     <div class="main-content">
+       <div class="detail-cards">
+          <h2>What this place has to offer</h2>
+          <span><i class="fa-solid fa-wind"></i>8 AC Rooms</span>
+          <span><i class="fa-solid fa-couch"></i>8 Rooms available</span>
+          <span><i class="fa-solid fa-car"></i>50 Car parking</span>
+          <span><i class="fa-solid fa-check"></i>Bridal Room</span>
+          <span><i class="fa-solid fa-check"></i>Electricity Back-up</span>
+          <span><i class="fa-solid fa-check"></i>Parking</span>
+       </div>
+       <div class="detail-cards">
+          <h2>Other Information</h2>
+          <span><i class="fa-solid fa-check"></i>Property type - Kalyana Mandapam</span>
+          <span><i class="fa-solid fa-tag"></i>Price type - Time Based Rent</span>
+          <span><i class="fa-solid fa-check"></i>is room available - Yes</span>
+          <span><i class="fa-solid fa-car"></i>Valet Parking - No</span>
+          <span><i class="fa-solid fa-bowl-rice"></i>Allowed cuisine - Both</span>
+       </div>
+       <div class="detail-cards">
+          <h2>Venue Policies</h2>
+          <span><i class="fa-solid fa-xmark"></i>Outside decorators not allowed</span>
+          <span><i class="fa-solid fa-check"></i>Outside DJ allowed</span>
+          <span><i class="fa-solid fa-xmark"></i>Outside Alcohol not allowed</span>
+          <span><i class="fa-solid fa-check"></i>Outside food allowed</span>
+       </div>
+       <div class="detail-cards">
+          <h2>Payment Policies</h2>
+          <span><i class="fa-solid fa-check"></i>50% payment on booking</span>
+          <span><i class="fa-solid fa-check"></i>50% payment on date</span>
+          <span><i class="fa-solid fa-xmark"></i>cancellation policy - Amount will be Refund</span>
+       </div>
+       <div class="detail-cards">
+          <h2>About Venue</h2>
+          <p style="font-size: 13px;">Welcome to Pathumudi Community Hall, a warm and welcoming venue in the heart of Lallbagh, Mangalore. With space to bring people together, it’s a lovely choice for weddings, family celebrations, community gatherings, and special occasions. Make your moments memorable at Pathumudi Community Hall.</p>
+       </div>
+     </div>
+     <div class="form-container" id="form">
+      <div class="form-title">Enter your details</div>
+      <form action="#">
+        <div class="user-details">
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Full name</span>
+            <input type="text" id="" required>
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Mobile Number</span>
+            <input type="number" id="" required>
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Email address</span>
+            <input type="text" id="" required>
+          </div>
+          <div class="input-box">
+            <span class="description">Alternate Contact Number (optional)</span>
+            <input type="number" placeholder="" id="" >
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Event Type</span>
+            <select name="Event" id="" required>
+              <option value="">Wedding</option>
+              <option value="">Reception</option>
+              <option value="">Birthday Party</option>
+              <option value="">Corporate Event</option>
+              <option value="">Get together</option>
+              
+            </select>
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Amount of time</span>
+            <input type="number" placeholder="e.g 1day, 2days, etc" id="" required>
+          </div>
+          <div  class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Cuisine</span>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="veg" name="cuisine" class="inline"><label for="veg">veg</label>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="Non-veg" name="cuisine" ><label for="Non-veg">Non-veg</label>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="not-decided" name="cuisine" ><label for="not-decided">Not decided</label>
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Room Type</span>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="ac" name="room" ><label for="ac">Ac rooms</label>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="non-ac" name="room" ><label for="non-ac">Non-Ac rooms</label>
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Stage</span>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="stage" name="stage" ><label for="stage">Required</label>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="Non-stage" name="stage" ><label for="Non-stage">Not-Required</label>
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Hall decoration</span>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="req" name="req" ><label for="req">Required</label>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="not-req" name="req" ><label for="not-req">Not Required</label>
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Photographer</span>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="photo" name="photo" ><label for="photo">Required</label>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="non-photo" name="non-photo"><label for="non-photo">Not-Required</label>
+           
+          </div>
+          <div class="input-box">
+            <span class="description"><i class="fa-solid fa-asterisk"></i>Payment Method</span>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="upi" name="payment-method" ><label for="upi">UPI</label>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="card" name="payment-method"><label for="card">Card(debit/credit)</label>
+            <input style="margin-right: 5px;width: 15px; height: 17px;" type="radio" id="cash" name="payment-method"><label for="cash">Cash before event</label>
+          </div>
+          <input style="color: white;
+  background-color: #C23E73;
+  height: 30px;
+  width: 50%;
+  border:none;
+  margin-left: 110px;
+  border-radius: 5px;
+  cursor: pointer;" class="submit" type="submit" name="" id="" onclick="closeFormcontainer()">
+
+        </div>
+      </form>
+     </div>
+       <div class="thankyoucontainer">
+         <img src="resources/Tick.png" alt="">
+         <h3>Thankyou</h3>
+         <p>Your booking request has been submitted. We’ll contact you soon to confirm availability and discuss the next steps..</p>
+         <button class="button-30" role="button">Okay</button>
+
+
+        </div>
+    </div>
+    
+    <footer style="width: 100%; position:absolute; left: 0;">
+    <div class="container">
+        <div class="follow">
+          <h4>Follow us</h4>
+              <div class="social">
+                <a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                <a href="https://x.com" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://youtube.com" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+        </div>
+        <div class="reachus">
+          <h4>Reach us</h4>
+          <p><i class="fa-solid fa-phone"></i> 9942892734</p>
+          <p><i class="fa-solid fa-envelope"></i> kumaraniket12016@gmail.com</p>
+        </div>
+        <div class="our-office">
+          <h4>Our office</h4>
+          <p>Plot 42, Sector 62 Electronic City Noida, Uttar Pradesh 201309 India</p>
+          <a href="#">View on Google Maps</a>
+        </div>
+        <div class="support">
+          <h4>Support</h4>
+          <a href="#">Manage your Bookings</a>
+          <a href="#">Contact Customer Service</a>
+        </div>
+    </div>
+    <hr>
+    <div class="lastwords">
+        <p>2026 www.Shagun.com. All Rights Reserved.</p>
+        <p>Made by Aniket <i class="fa-solid fa-heart"></i></p>
+    </div>
+    
+
+</footer>
+<script>
+  let form=document.getElementById("form");
+
+  function openFormcontainer(){
+    form.classList.add("openFormcontainer");
+  }
+</script>
+</body>
+</html>

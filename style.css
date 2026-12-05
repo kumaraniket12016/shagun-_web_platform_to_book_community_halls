@@ -285,10 +285,7 @@ header .big-box .halls-list .card .sub-card .pricebox a{
   transition: .3s linear;
 }
 header .big-box .halls-list .card .sub-card .pricebox a:hover{
-  border: 2px solid black;
-  background-color: white;
-  color:black;
-  font-weight: 700;
+  background-color: #db1564;
 }
 .memories{
   width: 65%;
@@ -795,7 +792,7 @@ header .discover-content .discover-text h1{
   top: 0px;
   transition: .2s linear;
   
-  left: 55px;
+  left: 30px;
 }
 .discover-body .discover-halls .cards .booking-box button:hover{
    background-color: #9E8B63;
@@ -803,3 +800,310 @@ header .discover-content .discover-text h1{
 .cards .card img{
   object-fit: cover;
 }
+.context{
+  height: auto;
+  width: 100%;
+  padding-top:30px ;
+  position: relative;
+  /* border: 1px solid black; */
+  
+}
+.context .top-content {
+   display: flex;
+   justify-content: space-evenly;
+   /* border:1px solid black; */
+   width: 100%;
+   height: auto;
+   border-radius: 25px;
+   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+   padding: 25px;
+}
+.context .top-content .image-context{
+  width: 50%;
+  height: 400px;
+  /* border: 1px solid black; */
+  padding: 10px 10px 10px 10px;
+  display: flex;
+  
+  /* border-radius: 5px; */
+}
+.context .top-content .image-context .image{
+  height: 100%;
+  width: 100%;
+  flex-grow: 1;
+  flex-basis: 0;
+  transition: .7s ease-in-out;
+  margin: 0 1%;
+  
+}
+.context .top-content .image-context .image:hover{
+  flex-basis: 80%;
+  transition: .7s linear;
+}
+/* .context .top-content .image-context .active{
+  flex-basis: 50%;
+} */
+.context .top-content .image-context .image img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.context .top-content .text-context{
+  width: 50%;
+  height: 100%;
+  /* border: 1px solid black; */
+  padding: 10px 10px 10px 10px;
+}
+.context .top-content .text-context a{
+  color: #2574dc;
+}
+.context .top-content .text-context h2{
+  font-weight: 600;
+}
+.context .top-content .text-context h2 i{
+  font-size: 22px;
+}
+.context .top-content .text-context .button-box{
+ height: auto;
+ width: 100%;
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: space-between;
+}
+.context .top-content .text-context .button-box span{
+  background-color: #fafafa;
+  /* border: 0.1px solid grey; */
+  border-radius: 15px;
+  padding: 4px 8px;
+  font-size: 14px;
+  color: #545454;
+  margin-bottom: 13px;
+  box-shadow: rgba(0, 0, 0, 0.11) 1.95px 1.95px 2.6px;
+}
+.context .top-content .text-context .book-here-buttons{
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+  height: auto;
+  margin-top: 30px;
+}
+.context .top-content .text-context .book-here-buttons button:nth-child(1){
+  color: #C23E73;
+  background-color: #fff;
+  border:1.5px solid #C23E73;
+  border-radius: 5px;
+  padding: 8px;
+  font-size: 14px;
+  width: 50%;
+  height: 100%;
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: 600px;
+  transition: .3s linear;
+}
+.context .top-content .text-context .book-here-buttons button:nth-child(1):hover{
+  background-color: #f0c8d8;
+}
+.context .top-content .text-context .book-here-buttons button:nth-child(2){
+  color: white;
+  background-color: #C23E73;
+  border:none;
+  border-radius: 5px;
+  font-size: 14px;
+  width: 50%;
+  height: 100%;
+  cursor: pointer;
+  font-weight: 600px;
+  transition: .3s linear;
+}
+.context .top-content .text-context .book-here-buttons button:nth-child(2):hover{
+  background-color: #db1564;
+}
+.context .main-content{
+  height:auto;
+  width: 100%;
+  /* border: 1px solid black; */
+  margin-top: 50px;
+}
+
+.context .main-content .detail-cards{
+  width: 80%;
+  height: auto;
+  /* border:1px solid black; */
+  margin-top: 0px;
+  margin-bottom: 40px;
+}
+.context .main-content .detail-cards span{
+  display: block;
+  line-height: 40px;
+}
+.context .main-content .detail-cards span i{
+  margin-right: 15px;
+  font-size:14px;
+}
+.context .main-content .detail-cards h2{
+ letter-spacing: 2px;
+ margin-top: 0px;
+ font-weight: 550;
+ font-size: 19px;
+}
+.context .form-container{
+  width: 40%;
+  height: auto;
+  position: absolute;
+  left: 40%;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  top: 30%;
+  background-color: #fff;
+  /* border: 1px solid black; */
+  padding: 25px 30px;
+  border-radius: 10px;
+  z-index: 5;
+  /* transform:translate(-50%,-50%) scale(0.1) ; */
+  /* visibility: hidden; */
+  /* transition: transform 0.5s, top 0.5s; */
+  
+
+}
+/* .openFormcontainer{
+  top:50%;
+  visibility: visible;
+  transform:translate(-50%,-50%) scale(1) ;
+
+} */
+.context .form-container .form-title{
+   margin-bottom: 15px;
+   font-weight: 500;
+   font-size: 25px;
+   letter-spacing: 3px;
+   position: relative;
+}
+.context .form-container .form-title::before{
+   position: absolute;
+   content: '';
+   bottom: 0;
+   height: 3px;
+   width: 30px;
+   background-color: #db1564;
+
+}
+.context .form-container form{
+   
+}
+.context .form-container form .user-details{
+ 
+}
+.context .form-container form .user-details .input-box{
+  margin-bottom: 29px;
+  
+}
+
+.context .form-container form .user-details .input-box span{
+  display: block;
+  font-weight: 400;
+  margin-bottom: 3px;
+  font-size: 18px;
+  letter-spacing: 2px;
+  
+}
+.context .form-container form .user-details .input-box label{
+  margin-right: 25px; 
+}
+.context .form-container form .user-details .input-box span i{
+  color: #db1564;
+  font-size: 8px;
+  position: absolute;
+  top: 15;
+  left: 20px;
+}
+.context .form-container form .user-details .input-box input{
+  height: 30px;
+  width:100%;
+}
+.context .form-container form .user-details .input-box input:hover{
+  border: 2px solid #db1564;
+  border-radius: 5px;
+}
+.context .form-container form .user-details .input-box select{
+  height: 35px;
+  width:100%
+}
+.context .form-container form .user-details input .submit{
+  color: white;
+  background-color: #C23E73;
+  height: 30px;
+  width: 50%;
+  border:none;
+  margin-left: 50px;
+}
+.context .thankyoucontainer{
+  /* border: 1px solid black; */
+  position:absolute;
+  top: 80%;
+  left:80%;
+  z-index: 9;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  width: 300px;
+  text-align: center;
+  background-color: white;
+  border-radius: 5px;
+  padding: 10px;
+}
+.context .thankyoucontainer h3{
+  letter-spacing: 2px;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+.context .thankyoucontainer img{
+  text-align: center;
+  height: 100;
+  width: 100px;
+  margin-top: -20%;
+  
+}
+.button-30 {
+  align-items: center;
+  appearance: none;
+  background-color: #FCFCFD;
+  border-radius: 4px;
+  border-width: 0;
+  box-shadow: rgba(45, 35, 66, 0.4) 0 2px 4px,rgba(45, 35, 66, 0.3) 0 7px 13px -3px,#D6D6E7 0 -3px 0 inset;
+  box-sizing: border-box;
+  color: #36395A;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: "JetBrains Mono",monospace;
+  height: 48px;
+  justify-content: center;
+  line-height: 1;
+  list-style: none;
+  overflow: hidden;
+  padding-left: 16px;
+  padding-right: 16px;
+  position: relative;
+  text-align: left;
+  text-decoration: none;
+  transition: box-shadow .15s,transform .15s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  will-change: box-shadow,transform;
+  font-size: 18px;
+}
+
+.button-30:focus {
+  box-shadow: #D6D6E7 0 0 0 1.5px inset, rgba(45, 35, 66, 0.4) 0 2px 4px, rgba(45, 35, 66, 0.3) 0 7px 13px -3px, #D6D6E7 0 -3px 0 inset;
+}
+
+.button-30:hover {
+  box-shadow: rgba(45, 35, 66, 0.4) 0 4px 8px, rgba(45, 35, 66, 0.3) 0 7px 13px -3px, #D6D6E7 0 -3px 0 inset;
+  transform: translateY(-2px);
+}
+
+.button-30:active {
+  box-shadow: #D6D6E7 0 3px 7px inset;
+  transform: translateY(2px);
+}
+
+
